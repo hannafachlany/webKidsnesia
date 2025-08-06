@@ -1,0 +1,27 @@
+# ENV
+.env
+.env.*
+storage/*.key
+
+# DEPENDENCIES
+vendor/
+node_modules/
+
+# BUILD & SYMLINK
+public/build/
+public/hot/
+public/storage/
+
+# TEMP / CACHE
+storage/framework/
+storage/logs/
+.phpunit.result.cache
+npm-debug.log*
+yarn-error.log*
+
+# LOCAL CONFIG
+Homestead.*
+auth.json
+.fleet/
+.idea/
+.vscode/

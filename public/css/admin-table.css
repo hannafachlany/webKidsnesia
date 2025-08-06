@@ -1,0 +1,65 @@
+/* TABEL UTAMA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* HEADER TABEL */
+table th,
+.table-responsive th {
+    background-color: #8FC2ECD4;
+    color: #fff;
+    padding: 10px;
+    text-align: left;
+    font-weight: bold;
+    font-family: 'Copyduck', sans-serif;
+    font-size: 14px;
+}
+
+/* ISI DATA TABEL */
+table td,
+.table-responsive td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    font-family: 'Poppins', sans-serif;
+    text-align: justify; /* Hanya isi tabel yang justify */
+    font-size: 14px;
+}
+
+/* ZEBRA STRIPE */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* HOVER */
+tr:hover {
+    background-color: #FFDEE3;
+    color: #333;
+    cursor: pointer;
+}
+
+/* RESPONSIF: Scroll horizontal jika perlu */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin-bottom: 1rem;
+}
+
+/* Tabel minimal agar bisa scroll horizontal */
+.table-responsive table {
+    width: 100%;
+    min-width: 700px; /* Paksa scroll jika konten panjang */
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+/* RESPONSIF UNTUK LAYAR KECIL */
+@media (max-width: 768px) {
+    .table-responsive table {
+        font-size: 12px;
+    }
+}
